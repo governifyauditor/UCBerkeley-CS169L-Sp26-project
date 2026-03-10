@@ -15,17 +15,17 @@ project:
       surname: 'YourSurname1'
       githubUsername: 'YourGithubUsername1'
     member2:
-      name: ' YourName2'
-      surname: ' YourSurname2'
-      githubUsername: ' YourGithubUsername2'
+      name: 'YourName2'
+      surname: 'YourSurname2'
+      githubUsername: 'YourGithubUsername2'
     member3:
-      name: ' YourName3'
-      surname: ' YourSurname3'
-      githubUsername: ' YourGithubUsername3'
+      name: 'YourName3'
+      surname: 'YourSurname3'
+      githubUsername: 'YourGithubUsername3'
     member4:
-      name: ' YourName4'
-      surname: ' YourSurname4'
-      githubUsername: ' YourGithubUsername4'
+      name: 'YourName4'
+      surname: 'YourSurname4'
+      githubUsername: 'YourGithubUsername4'
 ```
 2. Access the join page using the following link: https://join.bluejay.pre.governify.io
 3. Enter your repository URL and click Check. Then select the CS169L course, enter the code CS169L!, and click Join.
